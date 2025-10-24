@@ -19,7 +19,7 @@ const Navigation = () => {
     {
       name: "Facebook",
       icon: Facebook,
-      url: "https://facebook.com/southbankband",
+      url: "https://www.facebook.com/profile.php?id=61577176394539",
       color: "hover:text-blue-500"
     },
     {
